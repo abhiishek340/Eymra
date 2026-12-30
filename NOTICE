@@ -1,0 +1,12 @@
+Eymra
+Copyright 2026 Abhishek Yadav
+
+This product includes the SFace face recognition model from OpenCV Zoo
+(https://github.com/opencv/opencv_zoo), licensed under the Apache License 2.0
+and converted to Core ML. See ThirdParty/README.md for details of the
+conversion and ThirdParty/SFace-LICENSE.txt for the licence.
+
+The demo media in docs/media is not covered by the Apache License:
+  Photos: Unsplash photographers, via Lorem Picsum (Unsplash License).
+  Music:  "Inspired" by Kevin MacLeod (incompetech.com), licensed under
+          Creative Commons: By Attribution 4.0.
